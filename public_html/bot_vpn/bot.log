@@ -1,0 +1,638 @@
+2026-06-07 17:44:53 | INFO     | __main__ | ============================================================
+2026-06-07 17:44:53 | INFO     | __main__ | VPN Bot starting...
+2026-06-07 17:44:53 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-07 17:44:53 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-07 17:44:53 | INFO     | __main__ | API Client started
+2026-06-07 17:44:53 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-07 17:44:54 | INFO     | __main__ | Bot info: @FreelanceSarmat_bot (id=8914502418 name='Freelance')
+2026-06-07 17:44:54 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-07 17:44:54 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-07 17:44:54 | INFO     | __main__ | ============================================================
+2026-06-07 17:45:43 | INFO     | bot.handlers.start | User ahsarahsar (id=960692606) — registered
+2026-06-07 17:45:54 | INFO     | bot.handlers.subscription | Subscription purchased by user 960692606, expires 2026-07-07T17:45:53.955600
+2026-06-07 17:46:22 | INFO     | bot.handlers.devices | Device '/cancel' added for user 960692606
+2026-06-07 18:00:36 | INFO     | bot.handlers.subscription | Subscription purchased by user 960692606, expires 2026-07-07T18:00:36.447496
+2026-06-07 18:00:47 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-07 18:08:54 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-07 18:08:54 | INFO     | __main__ | Bot stopping...
+2026-06-07 18:08:54 | INFO     | bot.services.api_client | API Client session closed
+2026-06-07 18:08:54 | INFO     | __main__ | Bot stopped
+2026-06-07 18:09:02 | INFO     | __main__ | ============================================================
+2026-06-07 18:09:02 | INFO     | __main__ | VPN Bot starting...
+2026-06-07 18:09:02 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-07 18:09:02 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-07 18:09:02 | INFO     | __main__ | API Client started
+2026-06-07 18:09:02 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-07 18:09:02 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-07 18:09:02 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-07 18:09:02 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-07 18:09:02 | INFO     | __main__ | ============================================================
+2026-06-07 18:09:07 | INFO     | bot.handlers.start | User ahsarahsar (id=960692606) — returned
+2026-06-07 18:09:19 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-07 18:09:19 | INFO     | __main__ | Bot stopping...
+2026-06-07 18:09:19 | INFO     | bot.services.api_client | API Client session closed
+2026-06-07 18:09:19 | INFO     | __main__ | Bot stopped
+2026-06-07 22:42:33 | INFO     | __main__ | ============================================================
+2026-06-07 22:42:33 | INFO     | __main__ | VPN Bot starting...
+2026-06-07 22:42:33 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-07 22:42:33 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-07 22:42:33 | INFO     | __main__ | API Client started
+2026-06-07 22:42:33 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-07 22:42:33 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-07 22:42:33 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-07 22:42:33 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-07 22:42:33 | INFO     | __main__ | ============================================================
+2026-06-07 22:43:12 | INFO     | bot.handlers.subscription | Subscription purchased by user 960692606, expires 2026-07-07T22:43:12.279829
+2026-06-07 22:49:44 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-07 22:49:44 | INFO     | __main__ | Bot stopping...
+2026-06-07 22:49:44 | INFO     | bot.services.api_client | API Client session closed
+2026-06-07 22:49:44 | INFO     | __main__ | Bot stopped
+2026-06-07 22:49:56 | INFO     | __main__ | ============================================================
+2026-06-07 22:49:56 | INFO     | __main__ | VPN Bot starting...
+2026-06-07 22:49:56 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-07 22:49:56 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-07 22:49:56 | INFO     | __main__ | API Client started
+2026-06-07 22:49:56 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-07 22:49:56 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-07 22:49:57 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-07 22:49:57 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-07 22:49:57 | INFO     | __main__ | ============================================================
+2026-06-07 22:58:31 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-07 22:58:32 | INFO     | __main__ | Bot stopping...
+2026-06-07 22:58:32 | INFO     | bot.services.api_client | API Client session closed
+2026-06-07 22:58:32 | INFO     | __main__ | Bot stopped
+2026-06-07 22:58:41 | INFO     | __main__ | ============================================================
+2026-06-07 22:58:41 | INFO     | __main__ | VPN Bot starting...
+2026-06-07 22:58:41 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-07 22:58:41 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-07 22:58:41 | INFO     | __main__ | API Client started
+2026-06-07 22:58:41 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-07 22:58:41 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-07 22:58:41 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-07 22:58:41 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-07 22:58:41 | INFO     | __main__ | ============================================================
+2026-06-07 23:03:12 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-07 23:03:12 | INFO     | __main__ | Bot stopping...
+2026-06-07 23:03:12 | INFO     | bot.services.api_client | API Client session closed
+2026-06-07 23:03:12 | INFO     | __main__ | Bot stopped
+2026-06-07 23:03:21 | INFO     | __main__ | ============================================================
+2026-06-07 23:03:21 | INFO     | __main__ | VPN Bot starting...
+2026-06-07 23:03:21 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-07 23:03:21 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-07 23:03:21 | INFO     | __main__ | API Client started
+2026-06-07 23:03:21 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-07 23:03:22 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-07 23:03:22 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-07 23:03:22 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-07 23:03:22 | INFO     | __main__ | ============================================================
+2026-06-07 23:07:03 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-07 23:07:03 | INFO     | __main__ | Bot stopping...
+2026-06-07 23:07:03 | INFO     | bot.services.api_client | API Client session closed
+2026-06-07 23:07:03 | INFO     | __main__ | Bot stopped
+2026-06-07 23:07:15 | INFO     | __main__ | ============================================================
+2026-06-07 23:07:15 | INFO     | __main__ | VPN Bot starting...
+2026-06-07 23:07:15 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-07 23:07:15 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-07 23:07:15 | INFO     | __main__ | API Client started
+2026-06-07 23:07:15 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-07 23:07:15 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-07 23:07:15 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-07 23:07:15 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-07 23:07:15 | INFO     | __main__ | ============================================================
+2026-06-07 23:11:33 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-07 23:11:34 | INFO     | __main__ | Bot stopping...
+2026-06-07 23:11:34 | INFO     | bot.services.api_client | API Client session closed
+2026-06-07 23:11:34 | INFO     | __main__ | Bot stopped
+2026-06-07 23:11:42 | INFO     | __main__ | ============================================================
+2026-06-07 23:11:42 | INFO     | __main__ | VPN Bot starting...
+2026-06-07 23:11:42 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-07 23:11:42 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-07 23:11:42 | INFO     | __main__ | API Client started
+2026-06-07 23:11:42 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-07 23:11:42 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-07 23:11:42 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-07 23:11:42 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-07 23:11:42 | INFO     | __main__ | ============================================================
+2026-06-07 23:17:56 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-07 23:17:56 | INFO     | __main__ | Bot stopping...
+2026-06-07 23:17:56 | INFO     | bot.services.api_client | API Client session closed
+2026-06-07 23:17:56 | INFO     | __main__ | Bot stopped
+2026-06-07 23:18:11 | INFO     | __main__ | ============================================================
+2026-06-07 23:18:11 | INFO     | __main__ | VPN Bot starting...
+2026-06-07 23:18:11 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-07 23:18:11 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-07 23:18:11 | INFO     | __main__ | API Client started
+2026-06-07 23:18:11 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-07 23:18:11 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-07 23:18:11 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-07 23:18:11 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-07 23:18:11 | INFO     | __main__ | ============================================================
+2026-06-07 23:23:53 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-07 23:23:53 | INFO     | __main__ | Bot stopping...
+2026-06-07 23:23:53 | INFO     | bot.services.api_client | API Client session closed
+2026-06-07 23:23:53 | INFO     | __main__ | Bot stopped
+2026-06-07 23:26:49 | INFO     | __main__ | ============================================================
+2026-06-07 23:26:49 | INFO     | __main__ | VPN Bot starting...
+2026-06-07 23:26:49 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-07 23:26:49 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-07 23:26:49 | INFO     | __main__ | API Client started
+2026-06-07 23:26:49 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-07 23:26:49 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-07 23:26:49 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-07 23:26:49 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-07 23:26:49 | INFO     | __main__ | ============================================================
+2026-06-07 23:41:36 | INFO     | __main__ | ============================================================
+2026-06-07 23:41:36 | INFO     | __main__ | VPN Bot starting...
+2026-06-07 23:41:36 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-07 23:41:36 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-07 23:41:36 | INFO     | __main__ | API Client started
+2026-06-07 23:41:36 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-07 23:41:36 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-07 23:41:36 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-07 23:41:36 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-07 23:41:36 | INFO     | __main__ | ============================================================
+2026-06-07 23:47:05 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-07 23:47:05 | INFO     | __main__ | Bot stopping...
+2026-06-07 23:47:05 | INFO     | bot.services.api_client | API Client session closed
+2026-06-07 23:47:05 | INFO     | __main__ | Bot stopped
+2026-06-08 08:44:36 | INFO     | __main__ | ============================================================
+2026-06-08 08:44:36 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 08:44:36 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 08:44:36 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 08:44:36 | INFO     | __main__ | API Client started
+2026-06-08 08:44:36 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 08:44:36 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 08:44:36 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 08:44:36 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 08:44:36 | INFO     | __main__ | ============================================================
+2026-06-08 08:45:30 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 08:45:30 | INFO     | __main__ | Bot stopping...
+2026-06-08 08:45:30 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 08:45:30 | INFO     | __main__ | Bot stopped
+2026-06-08 08:58:34 | INFO     | __main__ | ============================================================
+2026-06-08 08:58:34 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 08:58:34 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 08:58:34 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 08:58:34 | INFO     | __main__ | API Client started
+2026-06-08 08:58:34 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 08:58:34 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 08:58:35 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 08:58:35 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 08:58:35 | INFO     | __main__ | ============================================================
+2026-06-08 09:16:32 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 09:16:32 | INFO     | __main__ | Bot stopping...
+2026-06-08 09:16:32 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 09:16:32 | INFO     | __main__ | Bot stopped
+2026-06-08 09:16:52 | INFO     | __main__ | ============================================================
+2026-06-08 09:16:52 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 09:16:52 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 09:16:52 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 09:16:52 | INFO     | __main__ | API Client started
+2026-06-08 09:16:52 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 09:16:52 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 09:16:52 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 09:16:52 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 09:16:52 | INFO     | __main__ | ============================================================
+2026-06-08 09:27:44 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 09:27:45 | INFO     | __main__ | Bot stopping...
+2026-06-08 09:27:45 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 09:27:45 | INFO     | __main__ | Bot stopped
+2026-06-08 10:21:51 | INFO     | __main__ | ============================================================
+2026-06-08 10:21:51 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 10:21:51 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 10:21:51 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 10:21:51 | INFO     | __main__ | API Client started
+2026-06-08 10:21:51 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 10:21:51 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 10:21:51 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 10:21:51 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 10:21:51 | INFO     | __main__ | ============================================================
+2026-06-08 10:30:06 | ERROR    | bot.handlers.vpn | Unexpected error in get_config for user 960692606: Telegram server says - Bad Request: can't parse entities: Unsupported start tag "class" at byte offset 144
+Traceback (most recent call last):
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/handlers/vpn.py", line 72, in callback_get_config
+    await callback.message.edit_text(
+  File "/home/a/ahsaraut/.local/lib/python3.10/site-packages/aiogram/methods/base.py", line 82, in emit
+    return await bot(self)
+  File "/home/a/ahsaraut/.local/lib/python3.10/site-packages/aiogram/client/bot.py", line 504, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+  File "/home/a/ahsaraut/.local/lib/python3.10/site-packages/aiogram/client/session/base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+  File "/home/a/ahsaraut/.local/lib/python3.10/site-packages/aiogram/client/session/aiohttp.py", line 177, in make_request
+    response = self.check_response(
+  File "/home/a/ahsaraut/.local/lib/python3.10/site-packages/aiogram/client/session/base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: can't parse entities: Unsupported start tag "class" at byte offset 144
+2026-06-08 10:39:05 | INFO     | __main__ | ============================================================
+2026-06-08 10:39:05 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 10:39:05 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 10:39:05 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 10:39:05 | INFO     | __main__ | API Client started
+2026-06-08 10:39:05 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 10:39:06 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 10:39:06 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 10:39:06 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 10:39:06 | INFO     | __main__ | ============================================================
+2026-06-08 10:56:39 | INFO     | __main__ | ============================================================
+2026-06-08 10:56:39 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 10:56:39 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 10:56:39 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 10:56:39 | INFO     | __main__ | API Client started
+2026-06-08 10:56:39 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 10:56:39 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 10:56:39 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 10:56:39 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 10:56:39 | INFO     | __main__ | ============================================================
+2026-06-08 11:06:35 | INFO     | __main__ | ============================================================
+2026-06-08 11:06:35 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 11:06:35 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 11:06:35 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 11:06:35 | INFO     | __main__ | API Client started
+2026-06-08 11:06:35 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 11:06:36 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 11:06:36 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 11:06:36 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 11:06:36 | INFO     | __main__ | ============================================================
+2026-06-08 11:21:09 | INFO     | __main__ | ============================================================
+2026-06-08 11:21:09 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 11:21:09 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 11:21:09 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 11:21:09 | INFO     | __main__ | API Client started
+2026-06-08 11:21:09 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 11:21:09 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 11:21:09 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 11:21:09 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 11:21:09 | INFO     | __main__ | ============================================================
+2026-06-08 12:33:08 | INFO     | __main__ | ============================================================
+2026-06-08 12:33:08 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 12:33:08 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 12:33:08 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 12:33:08 | INFO     | __main__ | API Client started
+2026-06-08 12:33:08 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 12:33:08 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 12:33:09 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 12:33:09 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 12:33:09 | INFO     | __main__ | ============================================================
+2026-06-08 12:33:52 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-08 12:40:39 | INFO     | bot.handlers.start | User cum76 (id=890653752) — registered
+2026-06-08 12:41:05 | ERROR    | bot.services.api_client | Network error calling GET /vpn/status/890653752: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/status/890653752'
+2026-06-08 12:41:05 | ERROR    | bot.handlers.vpn | Unexpected error in vpn_status for user 890653752: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/status/890653752'
+Traceback (most recent call last):
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/handlers/vpn.py", line 203, in callback_vpn_status
+    data = await api_client.get_vpn_status(telegram_id=user.id)
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 161, in get_vpn_status
+    return await self._request("GET", f"/vpn/status/{telegram_id}")
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 93, in _request
+    data = await response.json()
+  File "/home/a/ahsaraut/.local/lib/python3.10/site-packages/aiohttp/client_reqrep.py", line 756, in json
+    raise ContentTypeError(
+aiohttp.client_exceptions.ContentTypeError: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/status/890653752'
+2026-06-08 20:05:38 | INFO     | __main__ | ============================================================
+2026-06-08 20:05:38 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 20:05:38 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 20:05:38 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 20:05:38 | INFO     | __main__ | API Client started
+2026-06-08 20:05:38 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 20:05:39 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 20:05:39 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 20:05:39 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 20:05:39 | INFO     | __main__ | ============================================================
+2026-06-08 20:06:00 | ERROR    | bot.services.api_client | Network error calling POST /vpn/regenerate: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/regenerate'
+2026-06-08 20:06:00 | ERROR    | bot.handlers.vpn | Unexpected error regenerating key for user 960692606: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/regenerate'
+Traceback (most recent call last):
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/handlers/vpn.py", line 152, in callback_do_regenerate
+    data = await api_client.regenerate_vpn_key(telegram_id=user.id)
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 153, in regenerate_vpn_key
+    return await self._request(
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 93, in _request
+    data = await response.json()
+  File "/home/a/ahsaraut/.local/lib/python3.10/site-packages/aiohttp/client_reqrep.py", line 756, in json
+    raise ContentTypeError(
+aiohttp.client_exceptions.ContentTypeError: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/regenerate'
+2026-06-08 20:07:11 | ERROR    | bot.handlers.vpn | Unexpected error in get_config for user 960692606: 'int' object is not subscriptable
+Traceback (most recent call last):
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/handlers/vpn.py", line 85, in callback_get_config
+    uuid_short = data.get("uuid", "")[:8] if data.get("uuid") else "N/A"
+TypeError: 'int' object is not subscriptable
+2026-06-08 20:16:55 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 20:16:55 | INFO     | __main__ | Bot stopping...
+2026-06-08 20:16:55 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 20:16:55 | INFO     | __main__ | Bot stopped
+2026-06-08 20:17:09 | INFO     | __main__ | ============================================================
+2026-06-08 20:17:09 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 20:17:09 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 20:17:09 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 20:17:09 | INFO     | __main__ | API Client started
+2026-06-08 20:17:09 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 20:17:09 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 20:17:09 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 20:17:09 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 20:17:09 | INFO     | __main__ | ============================================================
+2026-06-08 20:17:22 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-08 20:22:29 | ERROR    | bot.handlers.vpn | Unexpected error in get_config for user 960692606: 'int' object is not subscriptable
+Traceback (most recent call last):
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/handlers/vpn.py", line 85, in callback_get_config
+    uuid_short = data.get("uuid", "")[:8] if data.get("uuid") else "N/A"
+TypeError: 'int' object is not subscriptable
+2026-06-08 20:53:24 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 20:53:25 | INFO     | __main__ | Bot stopping...
+2026-06-08 20:53:25 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 20:53:25 | INFO     | __main__ | Bot stopped
+2026-06-08 20:53:41 | INFO     | __main__ | ============================================================
+2026-06-08 20:53:41 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 20:53:41 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 20:53:41 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 20:53:41 | INFO     | __main__ | API Client started
+2026-06-08 20:53:41 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 20:53:41 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 20:53:41 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 20:53:41 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 20:53:41 | INFO     | __main__ | ============================================================
+2026-06-08 20:53:51 | ERROR    | bot.services.api_client | Network error calling GET /vpn/config/960692606: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/config/960692606'
+2026-06-08 20:53:51 | ERROR    | bot.handlers.vpn | Unexpected error in get_config for user 960692606: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/config/960692606'
+Traceback (most recent call last):
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/handlers/vpn.py", line 68, in callback_get_config
+    data = await api_client.get_vpn_config(telegram_id=user.id)
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 149, in get_vpn_config
+    return await self._request("GET", f"/vpn/config/{telegram_id}")
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 93, in _request
+    data = await response.json()
+  File "/home/a/ahsaraut/.local/lib/python3.10/site-packages/aiohttp/client_reqrep.py", line 756, in json
+    raise ContentTypeError(
+aiohttp.client_exceptions.ContentTypeError: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/config/960692606'
+2026-06-08 20:54:07 | ERROR    | bot.services.api_client | Network error calling POST /vpn/regenerate: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/regenerate'
+2026-06-08 20:54:07 | ERROR    | bot.handlers.vpn | Unexpected error regenerating key for user 960692606: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/regenerate'
+Traceback (most recent call last):
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/handlers/vpn.py", line 152, in callback_do_regenerate
+    data = await api_client.regenerate_vpn_key(telegram_id=user.id)
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 153, in regenerate_vpn_key
+    return await self._request(
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 93, in _request
+    data = await response.json()
+  File "/home/a/ahsaraut/.local/lib/python3.10/site-packages/aiohttp/client_reqrep.py", line 756, in json
+    raise ContentTypeError(
+aiohttp.client_exceptions.ContentTypeError: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/regenerate'
+2026-06-08 20:54:22 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 20:54:23 | INFO     | __main__ | Bot stopping...
+2026-06-08 20:54:23 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 20:54:23 | INFO     | __main__ | Bot stopped
+2026-06-08 20:54:53 | INFO     | __main__ | ============================================================
+2026-06-08 20:54:53 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 20:54:53 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 20:54:53 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 20:54:53 | INFO     | __main__ | API Client started
+2026-06-08 20:54:53 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 20:54:54 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 20:54:54 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 20:54:54 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 20:54:54 | INFO     | __main__ | ============================================================
+2026-06-08 20:55:02 | ERROR    | bot.services.api_client | Network error calling POST /vpn/regenerate: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/regenerate'
+2026-06-08 20:55:02 | ERROR    | bot.handlers.vpn | Unexpected error regenerating key for user 960692606: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/regenerate'
+Traceback (most recent call last):
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/handlers/vpn.py", line 152, in callback_do_regenerate
+    data = await api_client.regenerate_vpn_key(telegram_id=user.id)
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 153, in regenerate_vpn_key
+    return await self._request(
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 93, in _request
+    data = await response.json()
+  File "/home/a/ahsaraut/.local/lib/python3.10/site-packages/aiohttp/client_reqrep.py", line 756, in json
+    raise ContentTypeError(
+aiohttp.client_exceptions.ContentTypeError: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/regenerate'
+2026-06-08 20:57:39 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 20:57:40 | INFO     | __main__ | Bot stopping...
+2026-06-08 20:57:40 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 20:57:40 | INFO     | __main__ | Bot stopped
+2026-06-08 20:57:50 | INFO     | __main__ | ============================================================
+2026-06-08 20:57:50 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 20:57:50 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 20:57:50 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 20:57:50 | INFO     | __main__ | API Client started
+2026-06-08 20:57:50 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 20:57:50 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 20:57:50 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 20:57:50 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 20:57:50 | INFO     | __main__ | ============================================================
+2026-06-08 20:58:55 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 20:58:56 | INFO     | __main__ | Bot stopping...
+2026-06-08 20:58:56 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 20:58:56 | INFO     | __main__ | Bot stopped
+2026-06-08 20:59:30 | INFO     | __main__ | ============================================================
+2026-06-08 20:59:30 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 20:59:30 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 20:59:30 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 20:59:30 | INFO     | __main__ | API Client started
+2026-06-08 20:59:30 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 20:59:30 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 20:59:30 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 20:59:30 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 20:59:30 | INFO     | __main__ | ============================================================
+2026-06-08 20:59:39 | INFO     | bot.handlers.vpn | VPN key regenerated for user 960692606
+2026-06-08 21:00:14 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-08 21:08:41 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 21:08:42 | INFO     | __main__ | Bot stopping...
+2026-06-08 21:08:42 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 21:08:42 | INFO     | __main__ | Bot stopped
+2026-06-08 21:09:14 | INFO     | __main__ | ============================================================
+2026-06-08 21:09:14 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 21:09:14 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 21:09:14 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 21:09:14 | INFO     | __main__ | API Client started
+2026-06-08 21:09:14 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 21:09:14 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 21:09:14 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 21:09:14 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 21:09:14 | INFO     | __main__ | ============================================================
+2026-06-08 21:09:22 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-08 21:16:53 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 21:16:53 | INFO     | __main__ | Bot stopping...
+2026-06-08 21:16:53 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 21:16:53 | INFO     | __main__ | Bot stopped
+2026-06-08 21:17:17 | INFO     | __main__ | ============================================================
+2026-06-08 21:17:17 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 21:17:17 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 21:17:17 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 21:17:17 | INFO     | __main__ | API Client started
+2026-06-08 21:17:17 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 21:17:18 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 21:17:18 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 21:17:18 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 21:17:18 | INFO     | __main__ | ============================================================
+2026-06-08 21:17:47 | INFO     | bot.handlers.vpn | VPN key regenerated for user 960692606
+2026-06-08 21:17:51 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-08 21:19:14 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 21:19:14 | INFO     | __main__ | Bot stopping...
+2026-06-08 21:19:14 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 21:19:14 | INFO     | __main__ | Bot stopped
+2026-06-08 21:19:23 | INFO     | __main__ | ============================================================
+2026-06-08 21:19:23 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 21:19:23 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 21:19:23 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 21:19:23 | INFO     | __main__ | API Client started
+2026-06-08 21:19:23 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 21:19:24 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 21:19:24 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 21:19:24 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 21:19:24 | INFO     | __main__ | ============================================================
+2026-06-08 21:19:31 | INFO     | bot.handlers.vpn | VPN key regenerated for user 960692606
+2026-06-08 21:19:36 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-08 21:38:48 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 21:38:48 | INFO     | __main__ | Bot stopping...
+2026-06-08 21:38:48 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 21:38:48 | INFO     | __main__ | Bot stopped
+2026-06-08 21:39:56 | INFO     | __main__ | ============================================================
+2026-06-08 21:39:56 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 21:39:56 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 21:39:56 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 21:39:56 | INFO     | __main__ | API Client started
+2026-06-08 21:39:56 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 21:39:56 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 21:39:56 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 21:39:56 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 21:39:56 | INFO     | __main__ | ============================================================
+2026-06-08 21:41:10 | INFO     | bot.handlers.vpn | VPN key regenerated for user 960692606
+2026-06-08 21:41:14 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-08 21:44:18 | INFO     | bot.handlers.subscription | Subscription purchased by user 960692606, expires 2026-07-08T21:44:18.438822
+2026-06-08 21:44:25 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-08 23:14:54 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 23:14:54 | INFO     | __main__ | Bot stopping...
+2026-06-08 23:14:54 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 23:14:54 | INFO     | __main__ | Bot stopped
+2026-06-08 23:15:04 | INFO     | __main__ | ============================================================
+2026-06-08 23:15:04 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 23:15:04 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 23:15:04 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 23:15:04 | INFO     | __main__ | API Client started
+2026-06-08 23:15:04 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 23:15:04 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 23:15:04 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 23:15:04 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 23:15:04 | INFO     | __main__ | ============================================================
+2026-06-08 23:15:18 | INFO     | bot.handlers.vpn | VPN key regenerated for user 960692606
+2026-06-08 23:15:24 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-08 23:17:18 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-08 23:17:18 | INFO     | __main__ | Bot stopping...
+2026-06-08 23:17:18 | INFO     | bot.services.api_client | API Client session closed
+2026-06-08 23:17:18 | INFO     | __main__ | Bot stopped
+2026-06-08 23:20:24 | INFO     | __main__ | ============================================================
+2026-06-08 23:20:24 | INFO     | __main__ | VPN Bot starting...
+2026-06-08 23:20:24 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-08 23:20:24 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-08 23:20:24 | INFO     | __main__ | API Client started
+2026-06-08 23:20:24 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-08 23:20:24 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-08 23:20:24 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-08 23:20:24 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-08 23:20:24 | INFO     | __main__ | ============================================================
+2026-06-08 23:20:59 | INFO     | bot.handlers.start | User cum76 (id=890653752) — returned
+2026-06-08 23:24:50 | INFO     | bot.handlers.subscription | Subscription purchased by user 890653752, expires 2026-07-08T23:24:50.092480
+2026-06-08 23:25:06 | INFO     | bot.handlers.vpn | VPN config sent to user 890653752
+2026-06-09 00:02:52 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-09 00:02:52 | INFO     | __main__ | Bot stopping...
+2026-06-09 00:02:52 | INFO     | bot.services.api_client | API Client session closed
+2026-06-09 00:02:52 | INFO     | __main__ | Bot stopped
+2026-06-10 16:25:17 | INFO     | __main__ | ============================================================
+2026-06-10 16:25:17 | INFO     | __main__ | VPN Bot starting...
+2026-06-10 16:25:17 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-10 16:25:17 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-10 16:25:17 | INFO     | __main__ | API Client started
+2026-06-10 16:25:17 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-10 16:25:18 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-10 16:25:18 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-10 16:25:18 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-10 16:25:18 | INFO     | __main__ | ============================================================
+2026-06-10 16:25:54 | INFO     | bot.handlers.subscription | Subscription purchased by user 960692606, expires 2026-07-10T16:25:54.023826
+2026-06-10 16:26:00 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-10 17:55:29 | WARNING  | aiogram.dispatcher | Received SIGINT signal
+2026-06-10 17:55:29 | INFO     | __main__ | Bot stopping...
+2026-06-10 17:55:29 | INFO     | bot.services.api_client | API Client session closed
+2026-06-10 17:55:29 | INFO     | __main__ | Bot stopped
+2026-06-10 17:55:59 | INFO     | __main__ | ============================================================
+2026-06-10 17:55:59 | INFO     | __main__ | VPN Bot starting...
+2026-06-10 17:55:59 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-10 17:55:59 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-10 17:55:59 | INFO     | __main__ | API Client started
+2026-06-10 17:55:59 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-10 17:55:59 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-10 17:55:59 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-10 17:55:59 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-10 17:55:59 | INFO     | __main__ | ============================================================
+2026-06-10 17:56:35 | INFO     | bot.handlers.vpn | VPN key regenerated for user 960692606
+2026-06-10 17:56:42 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-10 17:58:27 | INFO     | bot.handlers.start | User M_M_Marina (id=330436796) — registered
+2026-06-10 17:58:57 | INFO     | bot.handlers.subscription | Subscription purchased by user 330436796, expires 2026-07-10T17:58:57.155827
+2026-06-10 17:59:13 | INFO     | bot.handlers.vpn | VPN config sent to user 330436796
+2026-06-10 18:23:59 | INFO     | __main__ | ============================================================
+2026-06-10 18:23:59 | INFO     | __main__ | VPN Bot starting...
+2026-06-10 18:23:59 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-10 18:23:59 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-10 18:23:59 | INFO     | __main__ | API Client started
+2026-06-10 18:23:59 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices
+2026-06-10 18:24:00 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-10 18:24:00 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-10 18:24:00 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-10 18:24:00 | INFO     | __main__ | ============================================================
+2026-06-10 18:24:07 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-10 18:24:27 | ERROR    | bot.services.api_client | Network error calling GET /vpn/status/960692606: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/status/960692606'
+2026-06-10 18:24:27 | ERROR    | bot.handlers.vpn | Unexpected error in vpn_status for user 960692606: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/status/960692606'
+Traceback (most recent call last):
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/handlers/vpn.py", line 203, in callback_vpn_status
+    data = await api_client.get_vpn_status(telegram_id=user.id)
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 161, in get_vpn_status
+    return await self._request("GET", f"/vpn/status/{telegram_id}")
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 93, in _request
+    data = await response.json()
+  File "/home/a/ahsaraut/.local/lib/python3.10/site-packages/aiohttp/client_reqrep.py", line 756, in json
+    raise ContentTypeError(
+aiohttp.client_exceptions.ContentTypeError: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/status/960692606'
+2026-06-10 18:24:53 | INFO     | bot.handlers.devices | Device '/cancel' added for user 960692606
+2026-06-11 08:49:16 | INFO     | __main__ | ============================================================
+2026-06-11 08:49:16 | INFO     | __main__ | VPN Bot starting...
+2026-06-11 08:49:16 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-11 08:49:16 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-11 08:49:16 | INFO     | __main__ | API Client started
+2026-06-11 08:49:16 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices, fallback
+2026-06-11 08:49:17 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-11 08:49:17 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-11 08:49:17 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-11 08:49:17 | INFO     | __main__ | ============================================================
+2026-06-12 11:35:05 | INFO     | __main__ | ============================================================
+2026-06-12 11:35:05 | INFO     | __main__ | VPN Bot starting...
+2026-06-12 11:35:05 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-12 11:35:05 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-12 11:35:05 | INFO     | __main__ | API Client started
+2026-06-12 11:35:05 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices, fallback
+2026-06-12 11:35:05 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-12 11:35:05 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-12 11:35:05 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-12 11:35:05 | INFO     | __main__ | ============================================================
+2026-06-12 11:35:26 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-12 11:35:58 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-12 11:36:07 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-14 23:17:32 | INFO     | __main__ | ============================================================
+2026-06-14 23:17:32 | INFO     | __main__ | VPN Bot starting...
+2026-06-14 23:17:32 | INFO     | __main__ | Backend URL: http://127.0.0.1:8080
+2026-06-14 23:17:32 | INFO     | bot.services.api_client | API Client session created. Base URL: http://127.0.0.1:8080
+2026-06-14 23:17:32 | INFO     | __main__ | API Client started
+2026-06-14 23:17:32 | INFO     | __main__ | Routers registered: start, subscription, vpn, account, devices, fallback
+2026-06-14 23:17:33 | INFO     | __main__ | Bot info: @PivotVPNahsar_bot (id=8984360930 name='Peak VPN')
+2026-06-14 23:17:33 | INFO     | __main__ | Webhook deleted, pending updates dropped
+2026-06-14 23:17:33 | INFO     | __main__ | Bot is running. Press Ctrl+C to stop.
+2026-06-14 23:17:33 | INFO     | __main__ | ============================================================
+2026-06-14 23:18:45 | INFO     | bot.handlers.start | User fourteendayssss (id=972274130) — registered
+2026-06-14 23:19:42 | INFO     | bot.handlers.subscription | Subscription purchased by user 972274130, expires 2026-07-14T23:19:41.564348
+2026-06-14 23:19:58 | INFO     | bot.handlers.vpn | VPN config sent to user 972274130
+2026-06-14 23:30:47 | INFO     | bot.handlers.vpn | VPN config sent to user 960692606
+2026-06-14 23:31:31 | INFO     | bot.handlers.vpn | VPN config sent to user 972274130
+2026-06-14 23:31:38 | ERROR    | bot.services.api_client | Network error calling GET /vpn/status/972274130: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/status/972274130'
+2026-06-14 23:31:38 | ERROR    | bot.handlers.vpn | Unexpected error in vpn_status for user 972274130: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/status/972274130'
+Traceback (most recent call last):
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/handlers/vpn.py", line 207, in callback_vpn_status
+    data = await api_client.get_vpn_status(telegram_id=user.id)
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 161, in get_vpn_status
+    return await self._request("GET", f"/vpn/status/{telegram_id}")
+  File "/home/a/ahsaraut/panel/public_html/bot_vpn/bot/services/api_client.py", line 93, in _request
+    data = await response.json()
+  File "/home/a/ahsaraut/.local/lib/python3.10/site-packages/aiohttp/client_reqrep.py", line 756, in json
+    raise ContentTypeError(
+aiohttp.client_exceptions.ContentTypeError: 500, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://127.0.0.1:8080/vpn/status/972274130'
+2026-06-14 23:33:34 | INFO     | bot.handlers.vpn | VPN key regenerated for user 972274130
+2026-06-14 23:33:41 | INFO     | bot.handlers.vpn | VPN config sent to user 972274130
