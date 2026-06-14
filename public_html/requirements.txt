@@ -1,0 +1,21 @@
+# --- Telegram Bot Framework ---
+aiogram>=3.0.0
+
+# --- Backend API ---
+fastapi
+uvicorn[standard]
+
+# --- Database & ORM ---
+sqlalchemy
+
+# --- HTTP Clients (Async) ---
+aiohttp
+httpx
+
+# --- Configuration & Validation ---
+pydantic
+pydantic-settings
+python-dotenv
+
+# --- HTML Parsing (for 3X-UI login) ---
+beautifulsoup4
